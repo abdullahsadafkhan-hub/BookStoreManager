@@ -32,7 +32,7 @@
 - **Source Code:** https://github.com/abdullahsadafkhan-hub/BookStoreManager
 - **Database Schema:** [schema.sql](database/schema.sql)
 - **README File:** [README.md](README.md)
-- **Project Report (PDF):** [View Project Report](docs/BookStoreManager_Project_Report.pdf)
+- **Project Report (PDF):** [[View Project Report](docs/BookStoreManager_Project_Report.pdf)](https://github.com/abdullahsadafkhan-hub/BookStoreManager/blob/7d6bd334a23f3b6816a8d3e29109bf5a51df9799/docs/docs/BookStoreManager_Project_Report.pdf)
 - **ER Diagram:** [View ER Diagram](docs/BookStoreManager_ER_Diagram_Chen_Style.png)
 - **Author Commits:** https://github.com/abdullahsadafkhan-hub/BookStoreManager/commits?author=abdullahsadafkhan-hub
 
