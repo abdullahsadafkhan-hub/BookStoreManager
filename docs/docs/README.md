@@ -33,7 +33,6 @@
 - **Database Schema:** [schema.sql](database/schema.sql)
 - **README File:** [README.md](README.md)
 - **Project Report (PDF):** https://github.com/abdullahsadafkhan-hub/BookStoreManager/tree/73f15dde6355d4dfbde5145494073e16ead96021/docs/docs
-- **ER Diagram:** [View ER Diagram](docs/BookStoreManager_ER_Diagram_Chen_Style.png)
 - **Author Commits:** https://github.com/abdullahsadafkhan-hub/BookStoreManager/commits?author=abdullahsadafkhan-hub
 
 ---
